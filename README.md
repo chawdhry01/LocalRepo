@@ -1,1 +1,1 @@
-# this is my loal repo and its written in the README file
+# this is my local repo and its written in the README file
